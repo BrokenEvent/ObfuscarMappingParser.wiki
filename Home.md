@@ -32,13 +32,11 @@ Another useful feature is PDB files. Microsoft Visual Studio stores there method
 ## Known problems
 
 * If your stacktrace contains method from derived class which overrides a method of the base class, it would not be deobfuscated correctly. Just because this method of this class doesn't appear in the mapping file. It appears for the base class, but not for the derived. And the Obfuscar Mapping Parser is no way to know that current class inherits the base.
-* Deobfuscation of the stacktraces obfuscated using Unicode flag is not currenlty supported.
 
 ## Future plans
 
 * Assembly and reflection support. This will allow to solve issues with inheritance and also may improve the quality of stacktrace deobfuscation.
 * To made something like Visual Studio plugin for Obfuscar Mapping Parser. This will allow to process stacktraces just from IDE.
-* Deobfuscate stacktraces of the applications obfuscated to Unicode.
 
 ## Notification
 
