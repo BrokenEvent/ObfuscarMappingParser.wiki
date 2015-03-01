@@ -10,4 +10,6 @@ If you want to watch this project news, you may use one of following:
 
 [Own site](http://brokenevent.com)
 
+[Trello](https://trello.com/b/qglGMdCS/brokenevent-projects)
+
 This is really possible that information there will be updated more frequently than here.
